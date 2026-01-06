@@ -7,7 +7,7 @@ app.use("/level1", level1);
 
 app.get("/", (req, res) => {
   res.send(`<h2>Home Page</h2>
-        <a href="/level1" style="font-size: 20px;">Level 1</a>`);
+        <a href="${req.baseUrl}/level1" style="font-size: 20px;">Level 1</a>`);
 });
 app.listen(port, () => {
   console.log("Server is running");
